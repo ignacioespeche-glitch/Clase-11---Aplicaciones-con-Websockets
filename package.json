@@ -1,0 +1,19 @@
+{
+  "name": "clase-11---aplicacion-chat-con-websockets",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1",
+    "express-handlebars": "^8.0.4",
+    "socket.io": "^4.8.3",
+    "sweetalert2": "^11.26.17"
+  }
+}
